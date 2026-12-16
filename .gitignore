@@ -1,0 +1,27 @@
+# Yerel referans profil repoları (GitHub'a gitmez)
+clone/
+
+# AI talimat dosyası (Public repoda görünmesini istemiyorsan baştaki # işaretini kaldır)
+GEMINI.md
+
+# macOS sistem dosyaları
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Editör ve IDE ayarları
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Geçici dosyalar ve loglar
+*.log
+*.tmp
+
+#bilgi dosyaları
+repos.json
+
+#prompt
+promtYazma.md
