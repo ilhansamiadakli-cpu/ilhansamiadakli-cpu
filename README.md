@@ -4,8 +4,6 @@
 
 **Karadeniz Teknik Üniversitesi (KTÜ) — Yazılım Mühendisliği (2. Sınıf)**
 
-**C / C++** ile düşük seviyeli sistem programlama temellerimi güçlendiriyor, bellek verimli ve donanıma yakın mimariler üzerine kendimi geliştiriyorum.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
 
@@ -13,24 +11,10 @@
 
 ---
 
-## 👨‍💻 Hakkımda
+## 🎯 Odak ve Hedefler
 
-Karadeniz Teknik Üniversitesi (KTÜ) Yazılım Mühendisliği 2. sınıf öğrencisiyim. Akademik ve kişisel çalışmalarımda **C, C++, Java ve SQL** ile temel programlama, veri yapıları, nesne yönelimli programlama (OOP) ve ilişkisel veri tabanı pratiği yapıyorum.
-
-Uzun vadeli kariyer hedefim; **low-level sistem programlama**, **bellek yönetimi (memory management)** ve **runtime / VM mimarileri** alanlarında derinleşmek. Bu doğrultuda **Data-Oriented Design (DOD)**, gömülü sistemler (embedded systems) ve siber güvenlik konularını yakından takip ediyor ve öğrendiklerimi kademeli olarak somut projelere dönüştürüyorum.
-
----
-
-## 🎯 Aktif Pratiklerim ve Hedeflerim
-
-### Aktif Çalışma Alanlarım
-- **C / C++ Temelleri & Sistem Pratiği:** İşaretçiler (pointers), bellek kavramları, terminal tabanlı uygulamalar ve algoritmik denemeler.
-- **Yazılım Mühendisliği & Veri Tabanları:** Java ile nesne yönelimli programlama (OOP) ve SQL / MySQL ile ilişkisel veri tabanı tasarımı.
-
-### Derinleşmek İstediğim Hedef Alanlar
-- **Low-Level Sistemler & Bellek Yönetimi:** Donanıma yakın mimariler, manuel bellek yönetimi ve önbellek dostu (cache-friendly) tasarım.
-- **Runtime / VM Mimarileri & Data-Oriented Design (DOD):** Çalışma zamanı ortamları, oyun motoru çekirdekleri ve modüler sistem tasarımları.
-- **Gömülü Sistemler & Siber Güvenlik:** Donanım-yazılım etkileşimi ve Linux ortamında sistem seviyesi güvenlik pratikleri.
+- **Aktif Çalışma Alanlarım:** **C / C++** (işaretçiler, bellek kavramları, terminal uygulamaları ve algoritmik pratikler), **Java** (OOP) ve **SQL / MySQL** (ilişkisel veri tabanı tasarımı).
+- **Derinleştiğim Hedef Alanlar:** **Low-level sistem programlama**, **bellek yönetimi (memory management)**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, gömülü sistemler ve siber güvenlik.
 
 ---
 
