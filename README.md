@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
+[![CV İndir (PDF)](https://img.shields.io/badge/CV_%C4%B0ndir_(PDF)-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf)
 
 </div>
 
