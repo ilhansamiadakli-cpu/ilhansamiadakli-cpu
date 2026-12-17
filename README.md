@@ -4,11 +4,9 @@
 
 **Karadeniz Teknik Üniversitesi (KTÜ) — Yazılım Mühendisliği (2. Sınıf)**
 
-Odak Alanlarım: **Low-Level Sistem Programlama, Bellek Yönetimi & Runtime / VM Mimarileri**
+**C / C++** ile düşük seviyeli sistem programlama temellerimi güçlendiriyor, bellek verimli ve donanıma yakın mimariler üzerine kendimi geliştiriyorum.
 
-Donanıma yakın sistemler tasarlıyor, bellek verimli mimariler üzerine çalışıyor ve teknik yolculuğumu GitHub'da belgeliyorum.
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilhansamiadakli-cpu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
 
 </div>
@@ -17,37 +15,55 @@ Donanıma yakın sistemler tasarlıyor, bellek verimli mimariler üzerine çalı
 
 ## 👨‍💻 Hakkımda
 
-Karadeniz Teknik Üniversitesi (KTÜ) Yazılım Mühendisliği 2. sınıf öğrencisiyim. Temel odağım; **low-level sistem programlama**, **memory management (bellek yönetimi)** ve **runtime / VM mimarileri** üzerine güçlü bir mühendislik temeli inşa etmek.
+Karadeniz Teknik Üniversitesi (KTÜ) Yazılım Mühendisliği 2. sınıf öğrencisiyim. Akademik ve kişisel çalışmalarımda **C, C++, Java ve SQL** ile temel programlama, veri yapıları, nesne yönelimli programlama (OOP) ve ilişkisel veri tabanı pratiği yapıyorum.
 
-C ve C++ ağırlıklı çalışarak donanıma yakın yazılımlar, oyun motoru çekirdekleri (engine cores) ve veri odaklı tasarımlar (**Data-Oriented Design — DOD**) geliştiriyorum. Bunun yanında akademik ve kişisel projelerimde Java, TypeScript ve SQL teknolojilerini kullanıyorum.
-
-Gömülü sistemler (embedded systems) ve siber güvenlik alanlarında da kendimi geliştirerek, sistemlerin yalnızca nasıl çalıştığını değil aynı zamanda nasıl güvenli ve verimli kılınabileceğini araştırıyorum.
-
-GitHub profilimi hem aktif projelerimi hem de farklı dillerdeki deneysel çalışmalarımı düzenli bir şekilde paylaşmak için kullanıyorum.
+Uzun vadeli kariyer hedefim; **low-level sistem programlama**, **bellek yönetimi (memory management)** ve **runtime / VM mimarileri** alanlarında derinleşmek. Bu doğrultuda **Data-Oriented Design (DOD)**, gömülü sistemler (embedded systems) ve siber güvenlik konularını yakından takip ediyor ve öğrendiklerimi kademeli olarak somut projelere dönüştürüyorum.
 
 ---
 
-## 🎯 Güncel Odak Alanlarım
+## 🎯 Aktif Pratiklerim ve Hedeflerim
 
-- **Low-Level Sistem Programlama & Bellek Yönetimi:** C ve C++ ile işaretçiler (pointers), manuel bellek yönetimi, bellek yerleşimi ve yüksek performanslı sistem mimarileri.
-- **Runtime / VM Mimarileri & Dil Araçları:** Çalışma zamanı ortamları, özel AST parser/lexer yapıları ve programlanabilir araçlar.
-- **Data-Oriented Design (DOD):** Önbellek dostu (cache-friendly) veri yerleşimi, oyun motoru çekirdekleri ve modüler sistem tasarımı.
-- **Gömülü Sistemler & Siber Güvenlik:** Donanım-yazılım etkileşimi, Linux ortamında güvenlik pratikleri ve sistem seviyesi analiz.
+### Aktif Çalışma Alanlarım
+- **C / C++ Temelleri & Sistem Pratiği:** İşaretçiler (pointers), bellek kavramları, terminal tabanlı uygulamalar ve algoritmik denemeler.
 - **Yazılım Mühendisliği & Veri Tabanları:** Java ile nesne yönelimli programlama (OOP) ve SQL / MySQL ile ilişkisel veri tabanı tasarımı.
 
+### Derinleşmek İstediğim Hedef Alanlar
+- **Low-Level Sistemler & Bellek Yönetimi:** Donanıma yakın mimariler, manuel bellek yönetimi ve önbellek dostu (cache-friendly) tasarım.
+- **Runtime / VM Mimarileri & Data-Oriented Design (DOD):** Çalışma zamanı ortamları, oyun motoru çekirdekleri ve modüler sistem tasarımları.
+- **Gömülü Sistemler & Siber Güvenlik:** Donanım-yazılım etkileşimi ve Linux ortamında sistem seviyesi güvenlik pratikleri.
+
 ---
 
-## 🛠️ Teknoloji Yığını ve Araçlar
+## 🚀 Projeler
+
+### [terminal-based-RPG-game](https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game)
+
+**C | Terminal | ASCII**
+
+ASCII renk kodlarıyla zenginleştirilmiş, terminal üzerinden oynanan sıra tabanlı (turn-based) ilk RPG oyun projem.
+
+C dilinde temel oyun döngüsü, durum yönetimi ve terminal arayüzü kurma pratiği amacıyla geliştirilmiştir.
+
+### [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake)
+
+**C++ | Terminal Oyun Motoru**
+
+C++ ile düşük seviyeli mimari tasarım ve bellek yönetimi pratiklerini uygulamalı olarak geliştirmek hedefiyle başlatılan açık kaynaklı terminal oyun motoru projesi.
+
+**Durum:** Başlangıç aşamasında.
+
+---
+
+## 🛠️ Teknoloji Yığını ve Çalışma Ortamı
 
 ### Programlama Dilleri
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Geliştirme Ortamı ve Araçlar
+### Araçlar ve Ortamlar
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
@@ -56,53 +72,23 @@ GitHub profilimi hem aktif projelerimi hem de farklı dillerdeki deneysel çalı
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Toolchain ve Çalışma Ortamı
-
-- **Derleyiciler ve Hata Ayıklama:** GCC, Clang, LLDB
-- **Derleme Sistemleri:** CMake, Make
-- **İşletim Sistemleri ve Sanallaştırma:** macOS (Apple Silicon), UTM üzerinde Kali Linux
-- **Mimari İlgi Alanları:** Oyun motoru çekirdekleri, AST parser/lexer, Data-Oriented Design (DOD)
+- **Toolchain:** GCC, Clang, LLDB, CMake, Make
+- **Çalışma Ortamı:** macOS (Apple Silicon) ve UTM üzerinde Kali Linux
 
 ---
 
-## 📚 Öğrenme ve Laboratuvar Repoları
+## 📚 Öğrenme, Ders ve Deneme Repoları
 
-Bu repolar; üniversite derslerim, dil pratiklerim ve bağımsız deneysel çalışmalarımı içerir.
+Üniversite derslerim, dil pratiklerim ve kişisel ihtiyaçlara yönelik yan denemelerim:
 
-| Repo | Açıklama |
-|---|---|
-| [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | Belirli bir projeye hizmet etmeyen kişisel C/C++ deneme kodları ve donanıma yakın testler. |
-| [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | Java öğrenme sürecinde geliştirilen küçük ölçekli projelerin ana deposu. |
-| [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | SQL ve MySQL ile ilişkisel veri tabanı öğrenme ve sorgu pratikleri. |
-| [26-27-Veritaban-projesi](https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi) | Veri tabanı ve yönetimi dersi kapsamında Java ile geliştirilen ödev projesi. |
-
----
-
-## 🚀 Öne Çıkan Projeler
-
-### [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake) — Geliştirme Aşamasında
-
-**C++ | Terminal Oyun Motoru | Low-Level Mimari**
-
-C++ ile geliştirilen açık kaynaklı terminal oyun motoru projesi.
-
-Düşük seviyeli mimari tasarım, bellek yönetimi ve motor çekirdeği (engine core) pratiklerini uygulamalı olarak geliştirmek amacıyla üzerinde çalışılmaktadır.
-
-**Durum:** Aktif geliştirme aşamasında.
-
-### [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab)
-
-**TypeScript | React | Remotion**
-
-Remotion, React ve TypeScript kullanılarak geliştirilmiş veri odaklı (data-driven) modüler video motoru.
-
-### [terminal-based-RPG-game](https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game)
-
-**C | Terminal | ASCII**
-
-ASCII renk kodlarıyla zenginleştirilmiş, terminal üzerinden oynanan sıra tabanlı (turn-based) ilk RPG oyun projem.
+| Repo | Dil | Açıklama |
+|---|---|---|
+| [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | C / C++ | Belirli bir projeye bağlı olmayan kişisel C/C++ deneme kodları ve temel sistem pratikleri. |
+| [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | Java | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
+| [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | SQL | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
+| [26-27-Veritaban-projesi](https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi) | Java | Veri tabanı ve yönetimi dersi ödev projesi. |
+| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | TypeScript | Kişisel ihtiyaç için modüler ve geliştirilebilir mimaride hazırlanmış veri odaklı video aracı denemesi. |
 
 ---
 
