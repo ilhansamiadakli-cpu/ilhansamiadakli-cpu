@@ -31,9 +31,9 @@
 </p>
 
 <p align="center">
-  <img alt="Son 12 ay katkı geçmişi: 3D katkı şehri, commit, PR, yıldız, fork, açık repo, en uzun seri ve dil dağılımı (günlük güncellenir)" src="https://raw.githubusercontent.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/output/city-3d.svg" width="100%">
+  <img alt="Son 12 ay katkı geçmişi: 3D katkı şehri, commit, PR, yıldız, fork, açık repo, en uzun seri ve dil dağılımı " src="https://raw.githubusercontent.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/output/city-3d.svg" width="100%">
 </p>
 
 <p align="center">
-  <img alt="Katkı akvaryumu: balık yalnızca boş günleri yer, commit yapılan günler kalır (günlük güncellenir)" src="https://raw.githubusercontent.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/output/fish.svg" width="100%">
+  <img alt="" src="https://raw.githubusercontent.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/output/fish.svg" width="100%">
 </p>
