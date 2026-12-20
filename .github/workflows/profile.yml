@@ -5,6 +5,9 @@ on:
     # Her gün 03:00 UTC (06:00 TRT) otomatik güncelleme
     - cron: "0 3 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - test/visual-profile
 
 permissions:
   contents: write
