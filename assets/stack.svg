@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" width="720" height="274" role="img" aria-label="Teknoloji Yığını ve Çalışma Ortamı: 2x2 Grid">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161c4e"/>
+      <stop offset="55%" stop-color="#0b1030"/>
+      <stop offset="100%" stop-color="#060a16"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.075"/>
+    </pattern>
+    <clipPath id="clip"><rect width="720" height="274" rx="16"/></clipPath>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="720" height="274" fill="url(#bg)"/>
+    <rect width="720" height="274" fill="url(#dots)"/>
+    <circle cx="650" cy="35" r="95" fill="#8b6cff" opacity="0.46" filter="url(#blur)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-24 18;0 0" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </circle>
+
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#34d399">~/teknoloji-yigini</text>
+    <text x="692" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#8f9bc4">diller, araç zinciri &amp; ortam</text>
+    <line x1="28" y1="48" x2="692" y2="48" stroke="#ffffff" stroke-opacity="0.10"/>
+    <rect x="28" y="60" width="324" height="90" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="46" cy="82" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="58" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#ffffff">DİLLER</text>
+    <text x="46" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e2e6ff">C · C++ · Java · SQL</text>
+    <text x="46" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4cf">TypeScript (arayüz &amp; yan projeler)</text>
+    <rect x="368" y="60" width="324" height="90" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="386" cy="82" r="4" fill="#3de0ff">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="398" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#ffffff">ARAÇ ZİNCİRİ</text>
+    <text x="386" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e2e6ff">GCC · Clang · LLDB</text>
+    <text x="386" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4cf">CMake · Make · Git</text>
+    <rect x="28" y="164" width="324" height="90" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="46" cy="186" r="4" fill="#8b6cff">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="58" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#ffffff">VERİ TABANI &amp; BACKEND</text>
+    <text x="46" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e2e6ff">MySQL 8.4</text>
+    <text x="46" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4cf">Spring Boot (JDBC · Security / JWT)</text>
+    <rect x="368" y="164" width="324" height="90" rx="12" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="386" cy="186" r="4" fill="#ff7a45">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="398" y="190" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#ffffff">ÇALIŞMA ORTAMI</text>
+    <text x="386" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e2e6ff">CLion · VS Code</text>
+    <text x="386" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa4cf">macOS (Apple Silicon) · Kali Linux (UTM)</text>
+  </g>
+  <rect x="0.75" y="0.75" width="718.5" height="272.5" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>

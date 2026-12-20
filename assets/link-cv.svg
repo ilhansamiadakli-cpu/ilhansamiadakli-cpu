@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 74" width="300" height="74" role="img" aria-label="ÖZGEÇMİŞ: CV İndir (PDF)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161c4e"/>
+      <stop offset="55%" stop-color="#0b1030"/>
+      <stop offset="100%" stop-color="#060a16"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.075"/>
+    </pattern>
+    <clipPath id="clip"><rect width="300" height="74" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="300" height="74" fill="url(#bg)"/>
+    <rect width="300" height="74" fill="url(#dots)"/>
+    <circle cx="36" cy="37" r="20" fill="#34d399" fill-opacity="0.16">
+      <animate attributeName="r" values="18;22;18" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="translate(36 37)"><path d="M-8 -11 H2.5 L9 -4.5 V11 H-8 Z" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/><path d="M2.5 -11 V-4.5 H9" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/><line x1="-3.5" y1="2" x2="4.5" y2="2" stroke="#34d399" stroke-width="1.8" stroke-linecap="round"/><line x1="-3.5" y1="6" x2="2.5" y2="6" stroke="#34d399" stroke-width="1.8" stroke-linecap="round"/></g>
+    <text x="66" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#8f9bc4">ÖZGEÇMİŞ</text>
+    <text x="66" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">CV İndir (PDF)</text>
+    <text x="282" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#34d399">-&gt;</text>
+  </g>
+  <rect x="0.75" y="0.75" width="298.5" height="72.5" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>
