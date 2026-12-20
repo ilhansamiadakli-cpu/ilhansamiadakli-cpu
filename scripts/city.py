@@ -209,7 +209,7 @@ def render(d):
         (px, py), b = peak_xy
         day = fmt_tr_date(dt.date.fromisoformat(d["peak"]["date"]))
         left = px > 580
-        bw = 204
+        bw = max(228, len(f"en verimli gün · {day}") * 7 + 34)
         lx = px - (bw + 26) if left else px + 26
         ly = max(150, py - 62)
         inner = (
