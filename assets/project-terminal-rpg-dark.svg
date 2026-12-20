@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 278" width="590" height="278" role="img" aria-label="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" width="480" height="272" role="img" aria-label="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f172a"/>
       <stop offset="55%" stop-color="#0b1120"/>
       <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.08"/>
     </pattern>
     <clipPath id="clip">
-      <rect width="590" height="278" rx="16"/>
+      <rect width="480" height="272" rx="14"/>
     </clipPath>
     <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
@@ -18,27 +18,27 @@
     </linearGradient>
   </defs>
   <g clip-path="url(#clip)">
-    <rect width="590" height="278" fill="url(#bg)"/>
-    <rect width="590" height="278" fill="url(#grid)"/>
-    <rect x="-200" y="0" width="200" height="2.5" fill="url(#beam)">
-      <animate attributeName="x" values="-200;590" dur="5.2s" repeatCount="indefinite"/>
+    <rect width="480" height="272" fill="url(#bg)"/>
+    <rect width="480" height="272" fill="url(#grid)"/>
+    <rect x="-160" y="0" width="160" height="2.5" fill="url(#beam)">
+      <animate attributeName="x" values="-160;480" dur="5.2s" repeatCount="indefinite"/>
     </rect>
-    <text x="28" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1f5f9">terminal-based-RPG-game</text>
-    <rect x="460" y="27" width="102" height="26" rx="13" fill="#162033" stroke="#2c3d59" stroke-width="1"/>
-    <text x="511" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#34d399">Tamamlandı</text>
-    <text x="28" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#94a3b8">Sıra Tabanlı (Turn-Based) Terminal RPG Oyunu</text>
-    <line x1="28" y1="92" x2="562" y2="92" stroke="#1e293b" stroke-width="1"/>
+    <text x="22" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.2" fill="#f1f5f9">terminal-based-RPG-game</text>
+    <rect x="366" y="23" width="92" height="24" rx="12" fill="#162033" stroke="#2c3d59" stroke-width="1"/>
+    <text x="412" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#34d399">Tamamlandı</text>
+    <text x="22" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Sıra Tabanlı (Turn-Based) Terminal RPG Oyunu</text>
+    <line x1="22" y1="82" x2="458" y2="82" stroke="#1e293b" stroke-width="1"/>
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#cbd5e1">
-      <text x="28" y="122"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  ANSI / ASCII renk kodlarıyla terminal tabanlı arayüz</text>
-      <text x="28" y="150"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  C dilinde temel oyun döngüsü (game loop) ve durum yönetimi</text>
-      <text x="28" y="178"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  İlk kapsamlı kişisel proje olarak geliştirilip tamamlandı</text>
+      <text x="22" y="110"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  ANSI / ASCII renk kodlarıyla terminal arayüzü</text>
+      <text x="22" y="138"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  C dilinde temel game loop ve state management</text>
+      <text x="22" y="166"><tspan fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  İlk kapsamlı kişisel proje olarak tamamlandı</text>
     </g>
-    <rect x="28" y="196" width="534" height="28" rx="6" fill="#162033" stroke="#2c3d59" stroke-width="1"/>
-    <text x="42" y="214" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#94a3b8"><tspan fill="#34d399">$</tspan> ./rpg  <tspan fill="#64748b">//</tspan>  game-loop · state-management · ANSI/ASCII</text>
-    <line x1="28" y1="234" x2="562" y2="234" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="35" cy="256" r="5" fill="#94a3b8"/>
-    <text x="48" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#94a3b8">C</text>
-    <text x="562" y="260" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#34d399">Repoyu incele -&gt;</text>
+    <rect x="22" y="184" width="436" height="28" rx="6" fill="#162033" stroke="#2c3d59" stroke-width="1"/>
+    <text x="34" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#94a3b8"><tspan fill="#34d399">$</tspan> ./rpg  <tspan fill="#64748b">//</tspan>  game-loop · state · ANSI/ASCII</text>
+    <line x1="22" y1="224" x2="458" y2="224" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="247" r="4.5" fill="#94a3b8"/>
+    <text x="40" y="251" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#94a3b8">C</text>
+    <text x="458" y="251" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#34d399">Repoyu incele -&gt;</text>
   </g>
-  <rect x="0.75" y="0.75" width="588.5" height="276.5" rx="16" fill="none" stroke="#263248" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="478.5" height="270.5" rx="14" fill="none" stroke="#263248" stroke-width="1.5"/>
 </svg>

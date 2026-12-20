@@ -6,7 +6,13 @@
   </picture>
 </p>
 
-Karadeniz Teknik Üniversitesi (KTÜ) **Yazılım Mühendisliği 2. sınıf** öğrencisiyim. Şu anda **C/C++** sistem temelleri, **Java / Spring Boot** backend geliştirme ve **MySQL 8.4** ile ilişkisel veri tabanı uygulamaları üzerine aktif pratik yapıyorum. Uzun vadede **low-level sistem programlama**, **memory management**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, **gömülü sistemler** ve **siber güvenlik** alanlarında derinleşmeyi hedefliyorum.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+    <img alt="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri" src="./assets/about-dark.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384"><picture>
@@ -47,30 +53,29 @@ Karadeniz Teknik Üniversitesi (KTÜ) **Yazılım Mühendisliği 2. sınıf** ö
   </picture></a>
 </p>
 
-### Teknoloji Yığını ve Çalışma Ortamı · `~/teknoloji-yigini`
-
-| Kategori | Teknolojiler ve Araçlar |
-|---|---|
-| **Diller** | C, C++, Java, SQL *(arayüz ve yan projelerde TypeScript)* |
-| **Araç Zinciri** | GCC, Clang, LLDB, CMake, Make, Git |
-| **Veri Tabanı & Backend** | MySQL 8.4, Spring Boot (JDBC, Security / JWT) |
-| **Çalışma Ortamı** | CLion, VS Code · macOS (Apple Silicon), Kali Linux (UTM) |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Teknoloji Yığını ve Çalışma Ortamı: Diller, Araç Zinciri, Veri Tabanı ve Backend, Çalışma Ortamı" src="./assets/stack-dark.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/section-lab-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/section-lab-light.svg">
-    <img alt="Öğrenme, Ders ve Deneme Repoları — erken aşama denemeler ve dil pratikleri" src="./assets/section-lab-dark.svg" width="100%">
+    <img alt="Öğrenme, Ders ve Deneme Repoları — ders ve deneme repoları" src="./assets/section-lab-dark.svg" width="100%">
   </picture>
 </p>
 
-| Repo | Dil | Açıklama |
-|---|---|---|
-| [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake) | `C++` | Düşük seviyeli mimari tasarım ve bellek yönetimi pratikleri için başlatılan terminal oyun motoru denemesi *(başlangıç aşamasında)*. |
-| [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | `C / C++` | Belirli bir projeye bağlı olmayan kişisel C/C++ deneme kodları ve temel sistem pratikleri. |
-| [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | `Java` | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
-| [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | `SQL` | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
-| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | `TypeScript` | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |
+<p align="center">
+  <a href="https://github.com/ilhansamiadakli-cpu?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/lab-light.svg">
+    <img alt="Öğrenme, Ders ve Deneme Repoları: VoideEngine-Remake, C-Cpp-Laboratory, Java--.java--laboratory, SQL---mySQL---laboratory, remotion-lab — Tüm repoları incele" src="./assets/lab-dark.svg" width="100%">
+  </picture></a>
+</p>
 
 <p align="center">
   <picture>
