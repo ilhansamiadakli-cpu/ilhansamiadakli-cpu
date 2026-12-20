@@ -1,4 +1,4 @@
-.PHONY: help repos clone clean push
+.PHONY: help repos clone clean push push-branch
 .DEFAULT_GOAL := help
 
 ifeq (clone,$(firstword $(MAKECMDGOALS)))
@@ -13,6 +13,7 @@ help:
 	@echo "  make clone [URL]        - Referans repoyu clone/ klasörüne indirir (URL verilmezse panodan okur)"
 	@echo "  make clean              - clone/ klasörü içindeki indirilen referans repoları siler"
 	@echo "  make push               - Yerel commit'leri GitHub (origin main) üzerine gönderir"
+	@echo "  make push-branch        - Aktif test/özellik dalını önizleme için GitHub'a gönderir"
 	@echo "  make help               - Bu yardım mesajını gösterir"
 
 repos:
@@ -48,5 +49,22 @@ clean:
 	@echo "clone/ klasörü temizlendi."
 
 push:
-	@echo "Commit'ler GitHub'a gönderiliyor..."
+	@BRANCH=$$(git rev-parse --abbrev-ref HEAD); \
+	if [ "$$BRANCH" != "main" ]; then \
+		echo "Hata: Şu an '$$BRANCH' dalındasın. Canlıya almak için önce 'main' dalına geç veya 'make push-branch' kullan."; \
+		exit 1; \
+	fi
+	@echo "main dalı GitHub'a gönderiliyor..."
 	@git push origin main
+
+push-branch:
+	@BRANCH=$$(git rev-parse --abbrev-ref HEAD); \
+	if [ "$$BRANCH" = "main" ]; then \
+		echo "Zaten main dalındasın, 'make push' kullan."; \
+		exit 1; \
+	elif [ "$$BRANCH" = "HEAD" ]; then \
+		echo "Hata: Detached HEAD durumundasın. Önce bir dala geç."; \
+		exit 1; \
+	fi; \
+	echo "'$$BRANCH' dalı önizleme için GitHub'a gönderiliyor..."; \
+	git push -u origin "$$BRANCH"
