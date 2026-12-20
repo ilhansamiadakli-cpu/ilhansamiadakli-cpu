@@ -187,9 +187,7 @@ def render(weeks, total):
 
     total_fmt = f"{total:,}".replace(",", ".")
     o.append(f'<text x="{GX}" y="36" {MONO} font-size="14" font-weight="700" fill="{ACCENT}">~/akvaryum</text>')
-    o.append(f'<text x="{W - GX}" y="36" {MONO} font-size="12" fill="#8f9bc4" text-anchor="end">balık yalnızca boş günleri yer · commit&#39;ler kalır.</text>')
     o.append(f'<text x="{GX}" y="{H - 18}" {MONO} font-size="12" fill="#8f9bc4">{active} aktif gün · {total_fmt} katkı · {len(empty)} boş gün</text>')
-    o.append(f'<text x="{W - GX}" y="{H - 18}" {MONO} font-size="12" fill="#5d6890" text-anchor="end">günlük yenilenir</text>')
     o.append(f'</g><rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/></svg>')
     return "".join(o)
 
