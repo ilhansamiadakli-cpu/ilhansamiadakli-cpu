@@ -49,3 +49,20 @@ Erken aşama mimari denemelerim ve dil pratiklerim:
 | [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | Java | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
 | [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | SQL | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
 | [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | TypeScript | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |
+
+---
+
+### GitHub İstatistikleri
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=github_dark" height="165" alt="İlhan Sami Adaklı GitHub istatistik kartı" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=github_dark" height="165" alt="İlhan Sami Adaklı en çok commit atılan diller kartı" />
+  </picture>
+</p>
