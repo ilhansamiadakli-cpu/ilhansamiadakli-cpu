@@ -6,29 +6,23 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-    <img alt="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri" src="./assets/about-dark.svg" width="100%">
-  </picture>
-</p>
+Karadeniz Teknik Üniversitesi (KTÜ) **Yazılım Mühendisliği 2. sınıf** öğrencisiyim. Şu anda **C/C++** sistem temelleri, **Java / Spring Boot** backend geliştirme ve **MySQL 8.4** ile ilişkisel veri tabanı uygulamaları üzerine aktif pratik yapıyorum. Uzun vadede **low-level sistem programlama**, **memory management**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, **gömülü sistemler** ve **siber güvenlik** alanlarında derinleşmeyi hedefliyorum.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
-    <img alt="LinkedIn: ilhan-sami-adakli" src="./assets/link-linkedin-dark.svg" width="32%">
-  </picture></a>
-  <a href="mailto:ilhansamiadakli@gmail.com"><picture>
+    <img alt="LinkedIn: ilhan-sami-adakli" src="./assets/link-linkedin-dark.svg" width="265">
+  </picture></a><!--
+--><a href="mailto:ilhansamiadakli@gmail.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg">
-    <img alt="E-posta: ilhansamiadakli@gmail.com" src="./assets/link-email-dark.svg" width="32%">
-  </picture></a>
-  <a href="https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf"><picture>
+    <img alt="E-posta: ilhansamiadakli@gmail.com" src="./assets/link-email-dark.svg" width="265">
+  </picture></a><!--
+--><a href="https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/link-cv-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/link-cv-light.svg">
-    <img alt="Özgeçmiş: CV İndir (PDF)" src="./assets/link-cv-dark.svg" width="32%">
+    <img alt="Özgeçmiş: CV İndir (PDF)" src="./assets/link-cv-dark.svg" width="265">
   </picture></a>
 </p>
 
@@ -44,22 +38,23 @@
   <a href="https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-hotel-db-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-hotel-db-light.svg">
-    <img alt="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi" src="./assets/project-hotel-db-dark.svg" width="49%">
-  </picture></a>
-  <a href="https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game"><picture>
+    <img alt="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi" src="./assets/project-hotel-db-dark.svg" width="410">
+  </picture></a><!--
+--><a href="https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-terminal-rpg-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-terminal-rpg-light.svg">
-    <img alt="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu" src="./assets/project-terminal-rpg-dark.svg" width="49%">
+    <img alt="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu" src="./assets/project-terminal-rpg-dark.svg" width="410">
   </picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img alt="Teknoloji Yığını ve Çalışma Ortamı" src="./assets/stack-dark.svg" width="100%">
-  </picture>
-</p>
+### Teknoloji Yığını ve Çalışma Ortamı · `~/teknoloji-yigini`
+
+| Kategori | Teknolojiler ve Araçlar |
+|---|---|
+| **Diller** | C, C++, Java, SQL *(arayüz ve yan projelerde TypeScript)* |
+| **Araç Zinciri** | GCC, Clang, LLDB, CMake, Make, Git |
+| **Veri Tabanı & Backend** | MySQL 8.4, Spring Boot (JDBC, Security / JWT) |
+| **Çalışma Ortamı** | CLion, VS Code · macOS (Apple Silicon), Kali Linux (UTM) |
 
 <p align="center">
   <picture>
