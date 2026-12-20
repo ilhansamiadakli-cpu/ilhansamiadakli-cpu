@@ -61,11 +61,13 @@
   </picture>
 </p>
 
----
-
-### Öğrenme, Ders ve Deneme Repoları · `~/laboratuvar`
-
-Erken aşama mimari denemelerim, dil pratiklerim ve laboratuvar çalışmalarım:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-lab-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-lab-light.svg">
+    <img alt="Öğrenme, Ders ve Deneme Repoları — erken aşama denemeler ve dil pratikleri" src="./assets/section-lab-dark.svg" width="100%">
+  </picture>
+</p>
 
 | Repo | Dil | Açıklama |
 |---|---|---|
@@ -74,3 +76,11 @@ Erken aşama mimari denemelerim, dil pratiklerim ve laboratuvar çalışmalarım
 | [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | `Java` | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
 | [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | `SQL` | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
 | [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | `TypeScript` | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+    <img alt="GitHub Telemetri: Son 12 ay katkı yoğunluğu, seri, repo, yıldız ve dil dağılımı" src="./assets/stats-dark.svg" width="100%">
+  </picture>
+</p>
