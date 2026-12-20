@@ -1,9 +1,9 @@
-"""Generate Dark & Light SMIL-animated GitHub telemetry SVG cards from GitHub GraphQL API.
+"""Generate mobile-optimized Dark & Light SMIL-animated GitHub telemetry SVG cards.
 
 Zero external dependencies (Python 3.9+ stdlib only).
 Writes:
-  - assets/stats-dark.svg
-  - assets/stats-light.svg
+  - assets/stats-dark.svg  (viewBox 0 0 680 398)
+  - assets/stats-light.svg (viewBox 0 0 680 398)
 """
 import datetime
 import html
@@ -11,7 +11,6 @@ import json
 import os
 import pathlib
 import sys
-import urllib.error
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -146,7 +145,6 @@ def compute_streaks(days: list[dict]) -> tuple[int, int]:
         else:
             run = 0
 
-    # Current streak: allow today to be 0 if yesterday had contributions
     current = 0
     idx = len(days) - 1
     if idx >= 0 and days[idx]["contributionCount"] == 0:
@@ -202,74 +200,74 @@ def parse_user_stats(user: dict) -> dict:
 
 
 def render_stats_svg(stats: dict, t: dict, updated_date: str) -> str:
-    w, h = 1200, 296
+    w, h = 680, 398
     acc = t["accent"]
     eme = t["emerald"]
 
-    # 4 metric cards: x=36, 322, 608, 894 (width=270, gap=16)
+    # 4 metric cards: x=28, 187, 346, 505 (width=147, gap=12 -> 28 + 4*147 + 3*12 = 652)
     metrics = [
-        ("TOPLAM KATKI (12 AY)", f'{stats["total_contributions"]:,}'.replace(",", "."), eme, True),
+        ("KATKI (12 AY)", f'{stats["total_contributions"]:,}'.replace(",", "."), eme, True),
         ("EN UZUN SERİ", f'{stats["best_streak"]} gün', acc, False),
         ("AÇIK REPO", str(stats["total_repos"]), acc, False),
-        ("TOPLAM YILDIZ", str(stats["total_stars"]), eme, False),
+        ("YILDIZ", str(stats["total_stars"]), eme, False),
     ]
     metric_cards = []
     for idx, (label, val, col, pulse) in enumerate(metrics):
-        x = 36 + idx * 286
+        x = 28 + idx * 159
         dot_anim = (
             f'\n      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>'
             if pulse
             else ""
         )
         metric_cards.append(
-            f'    <rect x="{x}" y="68" width="270" height="74" rx="12" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
-            f'    <circle cx="{x + 18}" cy="90" r="4" fill="{col}">{dot_anim}</circle>\n'
-            f'    <text x="{x + 30}" y="94" font-family="{MONO}" font-size="11.5" font-weight="600" fill="{t["dim"]}">{esc(label)}</text>\n'
-            f'    <text x="{x + 18}" y="128" font-family="{SANS}" font-size="27" font-weight="700" letter-spacing="-0.4" fill="{t["text"]}">{esc(val)}</text>'
+            f'    <rect x="{x}" y="60" width="147" height="68" rx="10" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
+            f'    <circle cx="{x + 14}" cy="80" r="3.5" fill="{col}">{dot_anim}</circle>\n'
+            f'    <text x="{x + 24}" y="84" font-family="{MONO}" font-size="11" font-weight="600" fill="{t["dim"]}">{esc(label)}</text>\n'
+            f'    <text x="{x + 14}" y="114" font-family="{SANS}" font-size="24" font-weight="700" letter-spacing="-0.4" fill="{t["text"]}">{esc(val)}</text>'
         )
 
-    # 52-week contribution bar telemetry (x=52..728, 52 bars * 13px = 676px)
+    # 52-week telemetry bars inside x=44..636 (52 bars, step 11.4px, width 7.5px)
     weekly = stats["weekly_totals"]
     max_w = max(weekly) if any(weekly) else 1
     bars = []
     for i, cnt in enumerate(weekly):
-        bx = 52 + i * 13
+        bx = round(44 + i * 11.4, 1)
         if cnt <= 0:
             bh = 4
             fill = t["bar_empty"]
             op = "1"
         else:
             ratio = cnt / max_w
-            bh = max(7, round(ratio * 52))
+            bh = max(7, round(ratio * 50))
             if ratio > 0.65:
                 fill, op = eme, "0.95"
             elif ratio > 0.30:
                 fill, op = acc, "0.82"
             else:
                 fill, op = acc, "0.45"
-        by = 248 - bh
-        bars.append(f'      <rect x="{bx}" y="{by}" width="8" height="{bh}" rx="2.5" fill="{fill}" fill-opacity="{op}"/>')
+        by = 234 - bh
+        bars.append(f'      <rect x="{bx}" y="{by}" width="7.5" height="{bh}" rx="2" fill="{fill}" fill-opacity="{op}"/>')
 
-    # Top languages bar + 2x2 legend (x=762..1164)
+    # Language bar + 2x2 legend inside x=28..652 (y=262..364)
     langs = stats["top_langs"]
-    bar_w = 370.0
+    bar_w = 592.0
     total_pct = sum(l["pct"] for l in langs) or 100.0
-    seg_x = 778.0
+    seg_x = 44.0
     lang_segs = []
     for i, lang in enumerate(langs):
-        sw = round(bar_w * (lang["pct"] / total_pct), 2) if i < len(langs) - 1 else round(778.0 + bar_w - seg_x, 2)
+        sw = round(bar_w * (lang["pct"] / total_pct), 2) if i < len(langs) - 1 else round(44.0 + bar_w - seg_x, 2)
         if sw > 0:
-            lang_segs.append(f'      <rect x="{seg_x:.2f}" y="192" width="{sw:.2f}" height="10" fill="{lang["color"]}"/>')
+            lang_segs.append(f'      <rect x="{seg_x:.2f}" y="294" width="{sw:.2f}" height="10" fill="{lang["color"]}"/>')
             seg_x += sw
 
     lang_legend = []
     for i, lang in enumerate(langs):
-        lx = 778 if i % 2 == 0 else 972
-        ly = 224 if i < 2 else 247
+        lx = 44 if i % 2 == 0 else 348
+        ly = 328 if i < 2 else 351
         lang_legend.append(
-            f'    <circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{lang["color"]}"/>\n'
-            f'    <text x="{lx + 16}" y="{ly}" font-family="{SANS}" font-size="13.5" font-weight="600" fill="{t["text_sub"]}">'
-            f'{esc(lang["name"])} <tspan font-family="{MONO}" font-size="12" fill="{t["dim"]}">{lang["pct"]:.1f}%</tspan></text>'
+            f'    <circle cx="{lx + 5}" cy="{ly - 4.5}" r="4.5" fill="{lang["color"]}"/>\n'
+            f'    <text x="{lx + 17}" y="{ly}" font-family="{SANS}" font-size="14" font-weight="600" fill="{t["text_sub"]}">'
+            f'{esc(lang["name"])} <tspan font-family="{MONO}" font-size="12.5" fill="{t["dim"]}">{lang["pct"]:.1f}%</tspan></text>'
         )
 
     label_aria = (
@@ -286,45 +284,45 @@ def render_stats_svg(stats: dict, t: dict, updated_date: str) -> str:
         f'      <stop offset="55%" stop-color="{t["bg2"]}"/>\n'
         f'      <stop offset="100%" stop-color="{t["bg3"]}"/>\n'
         f'    </linearGradient>\n'
-        f'    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">\n'
+        f'    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">\n'
         f'      <circle cx="2" cy="2" r="1" fill="{t["dot"]}" fill-opacity="{t["dot_op"]}"/>\n'
         f'    </pattern>\n'
         f'    <clipPath id="clip">\n'
-        f'      <rect width="{w}" height="{h}" rx="16"/>\n'
+        f'      <rect width="{w}" height="{h}" rx="14"/>\n'
         f'    </clipPath>\n'
         f'    <clipPath id="lang-clip">\n'
-        f'      <rect x="778" y="192" width="370" height="10" rx="5"/>\n'
+        f'      <rect x="44" y="294" width="592" height="10" rx="5"/>\n'
         f'    </clipPath>\n'
         f'  </defs>\n'
         f'  <g clip-path="url(#clip)">\n'
         f'    <rect width="{w}" height="{h}" fill="url(#bg)"/>\n'
         f'    <rect width="{w}" height="{h}" fill="url(#grid)"/>\n'
-        f'    <text x="36" y="38" font-family="{MONO}" font-size="14" font-weight="700" fill="{acc}">~/github-telemetri</text>\n'
-        f'    <text x="1164" y="38" text-anchor="end" font-family="{MONO}" font-size="13" fill="{t["dim"]}">son 12 ay · günlük otomatik güncelleme</text>\n'
-        f'    <line x1="36" y1="54" x2="1164" y2="54" stroke="{t["divider"]}" stroke-width="1"/>\n'
+        f'    <text x="28" y="32" font-family="{MONO}" font-size="14" font-weight="700" fill="{acc}">~/github-telemetri</text>\n'
+        f'    <text x="652" y="32" text-anchor="end" font-family="{MONO}" font-size="12.5" fill="{t["dim"]}">son 12 ay · günlük güncelleme</text>\n'
+        f'    <line x1="28" y1="46" x2="652" y2="46" stroke="{t["divider"]}" stroke-width="1"/>\n'
         + "\n".join(metric_cards) + "\n"
-        f'    <rect x="36" y="158" width="710" height="104" rx="12" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
-        f'    <text x="52" y="180" font-family="{MONO}" font-size="11.5" font-weight="600" fill="{t["dim"]}">KATKI YOĞUNLUĞU · SON 52 HAFTA</text>\n'
-        f'    <text x="730" y="180" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{eme}">güncel seri: {stats["current_streak"]} gün</text>\n'
+        f'    <rect x="28" y="142" width="624" height="106" rx="10" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
+        f'    <text x="44" y="164" font-family="{MONO}" font-size="12" font-weight="600" fill="{t["dim"]}">KATKI YOĞUNLUĞU · SON 52 HAFTA</text>\n'
+        f'    <text x="636" y="164" text-anchor="end" font-family="{MONO}" font-size="12" fill="{eme}">güncel seri: {stats["current_streak"]} gün</text>\n'
         f'    <g>\n'
         + "\n".join(bars) + "\n"
         f'    </g>\n'
-        f'    <line x1="52" y1="192" x2="52" y2="250" stroke="{acc}" stroke-opacity="0.55" stroke-width="1.5">\n'
-        f'      <animate attributeName="x1" values="52;728;52" dur="9s" repeatCount="indefinite"/>\n'
-        f'      <animate attributeName="x2" values="52;728;52" dur="9s" repeatCount="indefinite"/>\n'
+        f'    <line x1="44" y1="178" x2="44" y2="236" stroke="{acc}" stroke-opacity="0.55" stroke-width="1.5">\n'
+        f'      <animate attributeName="x1" values="44;636;44" dur="8.5s" repeatCount="indefinite"/>\n'
+        f'      <animate attributeName="x2" values="44;636;44" dur="8.5s" repeatCount="indefinite"/>\n'
         f'    </line>\n'
-        f'    <rect x="762" y="158" width="402" height="104" rx="12" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
-        f'    <text x="778" y="180" font-family="{MONO}" font-size="11.5" font-weight="600" fill="{t["dim"]}">DİL DAĞILIMI</text>\n'
-        f'    <text x="1148" y="180" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["dim"]}">bayt bazlı</text>\n'
-        f'    <rect x="778" y="192" width="370" height="10" rx="5" fill="{t["bar_empty"]}"/>\n'
+        f'    <rect x="28" y="262" width="624" height="102" rx="10" fill="{t["card_bg"]}" stroke="{t["card_border"]}" stroke-width="1.2"/>\n'
+        f'    <text x="44" y="283" font-family="{MONO}" font-size="12" font-weight="600" fill="{t["dim"]}">DİL DAĞILIMI</text>\n'
+        f'    <text x="636" y="283" text-anchor="end" font-family="{MONO}" font-size="12" fill="{t["dim"]}">bayt bazlı</text>\n'
+        f'    <rect x="44" y="294" width="592" height="10" rx="5" fill="{t["bar_empty"]}"/>\n'
         f'    <g clip-path="url(#lang-clip)">\n'
         + "\n".join(lang_segs) + "\n"
         f'    </g>\n'
         + "\n".join(lang_legend) + "\n"
-        f'    <text x="36" y="282" font-family="{MONO}" font-size="11" fill="{t["dim"]}">kaynak: {esc(stats["source"])}</text>\n'
-        f'    <text x="1164" y="282" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t["dim"]}">son güncelleme: {esc(updated_date)} UTC</text>\n'
+        f'    <text x="28" y="384" font-family="{MONO}" font-size="11.5" fill="{t["dim"]}">kaynak: {esc(stats["source"])}</text>\n'
+        f'    <text x="652" y="384" text-anchor="end" font-family="{MONO}" font-size="11.5" fill="{t["dim"]}">son güncelleme: {esc(updated_date)} UTC</text>\n'
         f'  </g>\n'
-        f'  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="16" fill="none" stroke="{t["border"]}" stroke-width="1.5"/>\n'
+        f'  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" fill="none" stroke="{t["border"]}" stroke-width="1.5"/>\n'
         f'</svg>\n'
     )
 
@@ -344,8 +342,8 @@ def main() -> int:
         (OUT / f"stats-{theme_name}.svg").write_text(svg, encoding="utf-8")
 
     print(
-        f"Updated assets/stats-dark.svg and assets/stats-light.svg "
-        f"(contributions={stats['total_contributions']}, best_streak={stats['best_streak']}, "
+        f"Updated assets/stats-dark.svg and assets/stats-light.svg (viewBox 680x398; "
+        f"contributions={stats['total_contributions']}, best_streak={stats['best_streak']}, "
         f"repos={stats['total_repos']}, stars={stats['total_stars']})"
     )
     return 0
