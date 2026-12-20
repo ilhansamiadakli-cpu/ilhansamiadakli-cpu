@@ -1,51 +1,76 @@
-### İlhan Sami Adaklı
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="İlhan Sami Adaklı — Yazılım Mühendisliği Öğrencisi, Sistem Programlama, Backend ve Veri Tabanı" src="./assets/hero-dark.svg" width="100%">
+  </picture>
+</p>
 
-Karadeniz Teknik Üniversitesi (KTÜ) **Yazılım Mühendisliği 2. sınıf** öğrencisiyim. Şu anda **C/C++**, **Java** ve **SQL** ile sistem temelleri, nesne yönelimli programlama ve ilişkisel veri tabanı uygulamaları geliştiriyor; uzun vadede **low-level sistem programlama**, **memory management**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, **gömülü sistemler** ve **siber güvenlik** alanlarında derinleşmeyi hedefliyorum.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+    <img alt="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri" src="./assets/about-dark.svg" width="100%">
+  </picture>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
-[![E-posta](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
-[![CV İndir (PDF)](https://img.shields.io/badge/CV_%C4%B0ndir_(PDF)-2EA44F?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
+    <img alt="LinkedIn: ilhan-sami-adakli" src="./assets/link-linkedin-dark.svg" width="32%">
+  </picture></a>
+  <a href="mailto:ilhansamiadakli@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg">
+    <img alt="E-posta: ilhansamiadakli@gmail.com" src="./assets/link-email-dark.svg" width="32%">
+  </picture></a>
+  <a href="https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-cv-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/link-cv-light.svg">
+    <img alt="Özgeçmiş: CV İndir (PDF)" src="./assets/link-cv-dark.svg" width="32%">
+  </picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-work-light.svg">
+    <img alt="Öne Çıkan Projeler — somut mimari ve tamamlanan projeler" src="./assets/section-work-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-hotel-db-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-hotel-db-light.svg">
+    <img alt="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi" src="./assets/project-hotel-db-dark.svg" width="49%">
+  </picture></a>
+  <a href="https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-terminal-rpg-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-terminal-rpg-light.svg">
+    <img alt="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu" src="./assets/project-terminal-rpg-dark.svg" width="49%">
+  </picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Teknoloji Yığını ve Çalışma Ortamı" src="./assets/stack-dark.svg" width="100%">
+  </picture>
+</p>
 
 ---
 
-### Öne Çıkan Projeler
+### Öğrenme, Ders ve Deneme Repoları · `~/laboratuvar`
 
-#### [terminal-based-RPG-game](https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game) · `C`
-
-Terminal üzerinden oynanan, ANSI/ASCII renk kodlarıyla zenginleştirilmiş sıra tabanlı (turn-based) RPG oyunu.
-
-- **Amaç ve Kapsam:** C dilinde temel oyun döngüsü (game loop), durum yönetimi (state management) ve terminal arayüzü kurma pratiği üzerine inşa edildi.
-- **Durum:** İlk kapsamlı proje olarak tamamlandı.
-
-#### [26-27-Veritaban-projesi](https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi) · `Java` · `Spring Boot` · `MySQL` · `React / TypeScript`
-
-Otel rezervasyon, check-in/check-out, sezon fiyatlandırması, ek hizmet, ödeme, oda temizliği ve denetim logu süreçlerini uçtan uca yöneten full-stack **Otel Rezervasyon ve Konaklama Yönetim Sistemi**.
-
-- **Veri Tabanı Mimarisi:** 3NF normalleştirilmiş **13 tablo**, **14 trigger**, **6 stored procedure**, **4 view** ve atomik `START TRANSACTION` / `ROLLBACK` check-out akışıyla çakışma engeli ve veri bütünlüğü kuralları doğrudan **MySQL 8.4** katmanında zorunlu kılındı; indeks performansı `EXPLAIN ANALYZE` ile doğrulandı.
-- **Uygulama Katmanı:** **Java 21 / Spring Boot 3.5** (saf Spring JDBC, stateless HS256 JWT, 3 rollü yetkilendirme ve IDOR koruması, OpenAPI, asenkron e-posta bildirimi) ile **React 18 / TypeScript / Tailwind CSS / Recharts** arayüzü geliştirildi.
-- **Durum:** 62 otomatik backend testi (JUnit 5 / MockMvc) ve SQL doğrulama paketleriyle tamamlandı.
-
----
-
-### Teknoloji Yığını ve Çalışma Ortamı
-
-| Kategori | Teknolojiler ve Araçlar |
-|---|---|
-| **Programlama Dilleri** | C, C++, Java, SQL *(yan proje ve arayüzlerde TypeScript)* |
-| **Derleyici ve Araç Zinciri** | GCC, Clang, LLDB, CMake, Make, Git |
-| **Veri Tabanı ve Backend** | MySQL 8.4, Spring Boot (JDBC, Security / JWT) |
-| **Geliştirme ve Çalışma Ortamı** | CLion, VS Code · macOS (Apple Silicon), Kali Linux (UTM) |
-
----
-
-### Öğrenme, Ders ve Deneme Repoları
-
-Erken aşama mimari denemelerim ve dil pratiklerim:
+Erken aşama mimari denemelerim, dil pratiklerim ve laboratuvar çalışmalarım:
 
 | Repo | Dil | Açıklama |
 |---|---|---|
-| [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake) | C++ | Düşük seviyeli mimari tasarım ve bellek yönetimi pratikleri için başlatılan terminal oyun motoru denemesi *(başlangıç aşamasında)*. |
-| [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | C / C++ | Belirli bir projeye bağlı olmayan kişisel C/C++ deneme kodları ve temel sistem pratikleri. |
-| [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | Java | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
-| [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | SQL | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
-| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | TypeScript | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |
+| [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake) | `C++` | Düşük seviyeli mimari tasarım ve bellek yönetimi pratikleri için başlatılan terminal oyun motoru denemesi *(başlangıç aşamasında)*. |
+| [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | `C / C++` | Belirli bir projeye bağlı olmayan kişisel C/C++ deneme kodları ve temel sistem pratikleri. |
+| [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | `Java` | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
+| [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | `SQL` | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
+| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | `TypeScript` | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |

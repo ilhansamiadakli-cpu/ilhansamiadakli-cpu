@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="~/one-cikan-projeler — somut mimari &amp; tamamlanan projeler">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="54" rx="12"/>
+    </clipPath>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="54" fill="url(#bg)"/>
+    <rect width="1200" height="54" fill="url(#grid)"/>
+    <text x="32" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#38bdf8">~/one-cikan-projeler</text>
+    <text x="1168" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#64748b">somut mimari &amp; tamamlanan projeler</text>
+    <rect x="-240" y="51.5" width="240" height="2.5" fill="url(#scan)">
+      <animate attributeName="x" values="-240;1200" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="52.5" rx="12" fill="none" stroke="#263248" stroke-width="1.5"/>
+</svg>

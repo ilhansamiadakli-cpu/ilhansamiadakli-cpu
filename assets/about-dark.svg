@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="240" fill="url(#bg)"/>
+    <rect width="1200" height="240" fill="url(#grid)"/>
+    <text x="36" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" fill="#38bdf8">~/hakkimda</text>
+    <text x="1164" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#64748b">aktif pratik &amp; hedefler</text>
+    <line x1="36" y1="54" x2="1164" y2="54" stroke="#1e293b" stroke-width="1"/>
+    <text x="36" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.3" fill="#f1f5f9">Sistem temellerinden donanıma yakın yazılım mimarilerine.</text>
+    <rect x="36" y="108" width="64" height="3" rx="1.5" fill="#38bdf8">
+      <animate attributeName="width" values="56;156;56" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    </rect>
+    <circle cx="43" cy="147" r="5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="60" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#cbd5e1"><tspan font-weight="700" fill="#f1f5f9">Aktif Pratik:</tspan> C/C++ sistem temelleri, Java / Spring Boot backend ve MySQL 8.4 ilişkisel veri tabanı uygulamaları.</text>
+    <text x="38" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#38bdf8">&gt;</text>
+    <text x="60" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#cbd5e1"><tspan font-weight="700" fill="#f1f5f9">Derinleşme Hedefleri:</tspan> Low-level sistem programlama, memory management, runtime / VM mimarileri,</text>
+    <text x="60" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#cbd5e1">Data-Oriented Design (DOD), gömülü sistemler ve siber güvenlik.</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="16" fill="none" stroke="#263248" stroke-width="1.5"/>
+</svg>

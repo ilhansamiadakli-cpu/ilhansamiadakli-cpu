@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="İlhan Sami Adaklı — Yazılım Mühendisliği Öğrencisi, Sistem Programlama, Backend ve Veri Tabanı">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <linearGradient id="title-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="44%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#38bdf8">
+        <animate attributeName="offset" values="-0.2;1.2" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="56%" stop-color="#f1f5f9">
+        <animate attributeName="offset" values="-0.14;1.26" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="140" cy="40" r="150" fill="#0284c7" fill-opacity="0.14" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;36 20;0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="270" r="165" fill="#10b981" fill-opacity="0.14" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-30 -18;0 0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600">
+      <text x="56" y="76" fill="#38bdf8">~ $</text>
+      <text x="104" y="76" fill="#94a3b8">whoami</text>
+      <rect x="180" y="59" width="10" height="21" rx="2" fill="#38bdf8">
+        <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <text x="54" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.2" fill="url(#title-sheen)">İlhan Sami Adaklı</text>
+    <text x="56" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#cbd5e1">Yazılım Mühendisliği Öğrencisi <tspan fill="#38bdf8" font-weight="700">/</tspan> Sistem Programlama <tspan fill="#38bdf8" font-weight="700">/</tspan> Backend &amp; Veri Tabanı</text>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600">
+      <rect x="56" y="236" width="174" height="36" rx="18" fill="#38bdf8"/>
+      <text x="143" y="259" text-anchor="middle" fill="#082f49">KTÜ · 2. Sınıf</text>
+      <rect x="244" y="236" width="234" height="36" rx="18" fill="#162033" stroke="#2c3d59" stroke-width="1.2"/>
+      <circle cx="266" cy="254" r="4.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="282" y="259" fill="#cbd5e1">@ilhansamiadakli-cpu</text>
+    </g>
+    <g transform="translate(1015 160)">
+      <line x1="-136" y1="0" x2="136" y2="0" stroke="#94a3b8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 6"/>
+      <line x1="0" y1="-136" x2="0" y2="136" stroke="#94a3b8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 6"/>
+      <g>
+        <circle r="48" fill="none" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1.3"/>
+        <circle cx="48" cy="0" r="4.5" fill="#38bdf8">
+          <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="0.0s" repeatCount="indefinite"/>
+        </circle>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle r="86" fill="none" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1.3" stroke-dasharray="4 7"/>
+        <circle cx="86" cy="0" r="4.0" fill="#34d399">
+          <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+        </circle>
+        <animateTransform attributeName="transform" type="rotate" from="55 0 0" to="-305 0 0" dur="28s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <circle r="122" fill="none" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="1.3" stroke-dasharray="2 8"/>
+        <circle cx="122" cy="0" r="3.5" fill="#38bdf8">
+          <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="1.0s" repeatCount="indefinite"/>
+        </circle>
+        <animateTransform attributeName="transform" type="rotate" from="110 0 0" to="470 0 0" dur="42s" repeatCount="indefinite"/>
+      </g>
+      <circle r="24" fill="#162033" stroke="#38bdf8" stroke-width="1.6"/>
+      <text y="5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="#263248" stroke-width="1.5"/>
+</svg>

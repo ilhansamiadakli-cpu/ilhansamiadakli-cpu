@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 278" width="590" height="278" role="img" aria-label="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#0f172a" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="590" height="278" rx="16"/>
+    </clipPath>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="590" height="278" fill="url(#bg)"/>
+    <rect width="590" height="278" fill="url(#grid)"/>
+    <rect x="-200" y="0" width="200" height="2.5" fill="url(#beam)">
+      <animate attributeName="x" values="-200;590" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="28" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#0f172a">26-27-Veritaban-projesi</text>
+    <rect x="408" y="27" width="154" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="485" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0284c7">Tamamlandı · 62 Test</text>
+    <text x="28" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Otel Rezervasyon ve Konaklama Yönetim Sistemi</text>
+    <line x1="28" y1="92" x2="562" y2="92" stroke="#e2e8f0" stroke-width="1"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#334155">
+      <text x="28" y="120"><tspan fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  <tspan font-weight="700" fill="#0f172a">MySQL 8.4:</tspan> 3NF 13 tablo, 14 trigger, 6 SP, 4 view</text>
+      <text x="46" y="140" fill="#475569">Atomik START TRANSACTION / ROLLBACK ve EXPLAIN ANALYZE</text>
+      <text x="28" y="168"><tspan fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  <tspan font-weight="700" fill="#0f172a">Java 21 / Spring Boot 3.5:</tspan> saf JDBC, HS256 JWT, RBAC</text>
+      <text x="46" y="188" fill="#475569">IDOR koruması, OpenAPI, asenkron e-posta bildirimi</text>
+      <text x="28" y="216"><tspan fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-weight="700">▸</tspan>  <tspan font-weight="700" fill="#0f172a">Arayüz:</tspan> React 18, TypeScript, Tailwind CSS, Recharts</text>
+    </g>
+    <line x1="28" y1="234" x2="562" y2="234" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="35" cy="256" r="5" fill="#b45309"/>
+    <text x="48" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#475569">Java · Spring Boot · MySQL · TS</text>
+    <text x="562" y="260" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#0284c7">Repoyu incele -&gt;</text>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="276.5" rx="16" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+</svg>
