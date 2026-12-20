@@ -1,96 +1,68 @@
-<div align="center">
+### İlhan Sami Adaklı
 
-# Merhaba, Ben İlhan Sami Adaklı 👋
+Karadeniz Teknik Üniversitesi (KTÜ) **Yazılım Mühendisliği 2. sınıf** öğrencisiyim. Şu anda **C/C++**, **Java** ve **SQL** ile aktif olarak sistem temelleri, nesne yönelimli programlama ve ilişkisel veri tabanı pratikleri geliştiriyor; uzun vadede **low-level sistem programlama**, **memory management**, **runtime / VM mimarileri** ve **Data-Oriented Design (DOD)** alanlarında derinleşmeyi hedefliyorum.
 
-**Karadeniz Teknik Üniversitesi (KTÜ) — Yazılım Mühendisliği (2. Sınıf)**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
-[![CV İndir (PDF)](https://img.shields.io/badge/CV_%C4%B0ndir_(PDF)-2EA44F?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384)
+[![E-posta](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ilhansamiadakli@gmail.com)
+[![CV İndir (PDF)](https://img.shields.io/badge/CV_%C4%B0ndir_(PDF)-2EA44F?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf)
 
 ---
 
-## 🎯 Odak ve Hedefler
+### Odak ve Hedefler
 
-- **Aktif Çalışma Alanlarım:** **C / C++** (işaretçiler, bellek kavramları, terminal uygulamaları ve algoritmik pratikler), **Java** (OOP) ve **SQL / MySQL** (ilişkisel veri tabanı tasarımı).
-- **Derinleştiğim Hedef Alanlar:** **Low-level sistem programlama**, **bellek yönetimi (memory management)**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, gömülü sistemler ve siber güvenlik.
-
----
-
-## 🚀 Projeler
-
-### [terminal-based-RPG-game](https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game)
-
-**C | Terminal | ASCII**
-
-ASCII renk kodlarıyla zenginleştirilmiş, terminal üzerinden oynanan sıra tabanlı (turn-based) ilk RPG oyun projem.
-
-C dilinde temel oyun döngüsü, durum yönetimi ve terminal arayüzü kurma pratiği amacıyla geliştirilmiştir.
-
-### [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake)
-
-**C++ | Terminal Oyun Motoru**
-
-C++ ile düşük seviyeli mimari tasarım ve bellek yönetimi pratiklerini uygulamalı olarak geliştirmek hedefiyle başlatılan açık kaynaklı terminal oyun motoru projesi.
-
-**Durum:** Başlangıç aşamasında.
+- **Aktif Çalışma Alanlarım:** **C / C++** (işaretçiler, bellek kavramları, terminal uygulamaları ve algoritmik pratikler), **Java** (OOP) ve **SQL / MySQL** (ilişkisel veri tabanı tasarımı ve sorgulama).
+- **Hedeflerim ve Derinleştiğim Alanlar:** **Low-level sistem programlama**, **memory management**, **runtime / VM mimarileri**, **Data-Oriented Design (DOD)**, **gömülü sistemler** ve **siber güvenlik**.
 
 ---
 
-## 🛠️ Teknoloji Yığını ve Çalışma Ortamı
+### Öne Çıkan Proje
 
-### Programlama Dilleri
+#### [terminal-based-RPG-game](https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game) · `C`
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+Terminal üzerinden oynanan, ANSI/ASCII renk kodlarıyla zenginleştirilmiş sıra tabanlı (turn-based) RPG oyunu.
 
-### Araçlar ve Ortamlar
-
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CLion](https://img.shields.io/badge/CLion-000000?style=for-the-badge&logo=clion&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-- **Toolchain:** GCC, Clang, LLDB, CMake, Make
-- **Çalışma Ortamı:** macOS (Apple Silicon) ve UTM üzerinde Kali Linux
+- **Amaç ve Kapsam:** C dilinde temel oyun döngüsü (game loop), durum yönetimi (state management) ve terminal arayüzü kurma pratiği üzerine inşa edildi.
+- **Durum:** İlk kapsamlı proje olarak tamamlandı.
 
 ---
 
-## 📚 Öğrenme, Ders ve Deneme Repoları
+### Teknoloji Yığını ve Çalışma Ortamı
 
-Üniversite derslerim, dil pratiklerim ve kişisel ihtiyaçlara yönelik yan denemelerim:
+| Kategori | Teknolojiler ve Araçlar |
+|---|---|
+| **Programlama Dilleri** | C, C++, Java, SQL *(yan denemelerde TypeScript)* |
+| **Derleyici ve Araç Zinciri** | GCC, Clang, LLDB, CMake, Make, Git |
+| **Veri Tabanı ve Geliştirme** | MySQL, CLion, VS Code |
+| **Çalışma Ortamı** | macOS (Apple Silicon), Kali Linux (UTM) |
+
+---
+
+### Öğrenme, Ders ve Deneme Repoları
+
+Üniversite derslerim, erken aşama mimari denemelerim ve dil pratiklerim:
 
 | Repo | Dil | Açıklama |
 |---|---|---|
+| [VoideEngine-Remake](https://github.com/ilhansamiadakli-cpu/VoideEngine-Remake) | C++ | Düşük seviyeli mimari tasarım ve bellek yönetimi pratikleri için başlatılan terminal oyun motoru denemesi *(başlangıç aşamasında)*. |
 | [C-Cpp-Laboratory](https://github.com/ilhansamiadakli-cpu/C-Cpp-Laboratory) | C / C++ | Belirli bir projeye bağlı olmayan kişisel C/C++ deneme kodları ve temel sistem pratikleri. |
 | [Java--.java--laboratory](https://github.com/ilhansamiadakli-cpu/Java--.java--laboratory) | Java | Java ve OOP öğrenme sürecinde geliştirilen küçük ölçekli uygulamalar. |
 | [SQL---mySQL---laboratory](https://github.com/ilhansamiadakli-cpu/SQL---mySQL---laboratory) | SQL | SQL ve MySQL ile veri tabanı sorgu ve tasarım pratikleri. |
 | [26-27-Veritaban-projesi](https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi) | Java | Veri tabanı ve yönetimi dersi ödev projesi. |
-| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | TypeScript | Kişisel ihtiyaç için modüler ve geliştirilebilir mimaride hazırlanmış veri odaklı video aracı denemesi. |
+| [remotion-lab](https://github.com/ilhansamiadakli-cpu/remotion-lab) | TypeScript | Remotion, React ve TypeScript ile hazırlanmış veri odaklı modüler video aracı denemesi. |
 
 ---
 
-## 📊 GitHub İstatistikleri
+### GitHub İstatistikleri
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ilhansamiadakli-cpu&theme=dark&hide_border=true" height="165" alt="GitHub Streak İstatistikleri" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=github_dark" height="165" alt="En Çok Kullanılan Diller" />
-
-</div>
-
----
-
-<div align="center">
-
-*Öğreniyor, inşa ediyor ve donanıma bir adım daha yaklaşıyorum.*
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ilhansamiadakli-cpu&theme=github_dark" height="165" alt="İlhan Sami Adaklı GitHub istatistik kartı" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ilhansamiadakli-cpu&theme=github_dark" height="165" alt="İlhan Sami Adaklı en çok commit atılan diller kartı" />
+  </picture>
+</p>
