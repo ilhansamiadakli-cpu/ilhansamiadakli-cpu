@@ -1,86 +1,42 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="İlhan Sami Adaklı — Yazılım Mühendisliği Öğrencisi, Sistem Programlama, Backend ve Veri Tabanı" src="./assets/hero-dark.svg" width="100%">
-  </picture>
+  <img alt="İlhan Sami Adaklı — Yazılım Mühendisliği Öğrencisi, Sistem Programlama, Backend ve Veri Tabanı" src="./assets/hero.svg" width="100%">
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-    <img alt="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri" src="./assets/about-dark.svg" width="100%">
-  </picture>
+  <img alt="Hakkımda: Aktif pratik alanları ve uzun vadeli sistem programlama hedefleri" src="./assets/about.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
-    <img alt="LinkedIn: ilhan-sami-adakli" src="./assets/link-linkedin-dark.svg" width="265">
-  </picture></a><!--
---><a href="mailto:ilhansamiadakli@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg">
-    <img alt="E-posta: ilhansamiadakli@gmail.com" src="./assets/link-email-dark.svg" width="265">
-  </picture></a><!--
---><a href="https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/link-cv-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/link-cv-light.svg">
-    <img alt="Özgeçmiş: CV İndir (PDF)" src="./assets/link-cv-dark.svg" width="265">
-  </picture></a>
+  <a href="https://www.linkedin.com/in/ilhan-sami-adakl%C4%B1-54a249384"><img alt="LinkedIn: ilhan-sami-adakli" src="./assets/link-linkedin.svg" width="265"></a><!--
+--><a href="mailto:ilhansamiadakli@gmail.com"><img alt="E-posta: ilhansamiadakli@gmail.com" src="./assets/link-email.svg" width="265"></a><!--
+--><a href="https://github.com/ilhansamiadakli-cpu/ilhansamiadakli-cpu/releases/latest/download/Ilhan_Sami_Adakli_CV.pdf"><img alt="Özgeçmiş: CV İndir (PDF)" src="./assets/link-cv.svg" width="265"></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-work-light.svg">
-    <img alt="Öne Çıkan Projeler — somut mimari ve tamamlanan projeler" src="./assets/section-work-dark.svg" width="100%">
-  </picture>
+  <img alt="Öne Çıkan Projeler — somut mimari ve tamamlanan projeler" src="./assets/section-work.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-hotel-db-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-hotel-db-light.svg">
-    <img alt="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi" src="./assets/project-hotel-db-dark.svg" width="410">
-  </picture></a><!--
---><a href="https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-terminal-rpg-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-terminal-rpg-light.svg">
-    <img alt="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu" src="./assets/project-terminal-rpg-dark.svg" width="410">
-  </picture></a>
+  <a href="https://github.com/ilhansamiadakli-cpu/26-27-Veritaban-projesi"><img alt="26-27-Veritaban-projesi: Full-stack Otel Rezervasyon ve Konaklama Yönetim Sistemi" src="./assets/project-hotel-db.svg" width="410"></a><!--
+--><a href="https://github.com/ilhansamiadakli-cpu/terminal-based-RPG-game"><img alt="terminal-based-RPG-game: C ile geliştirilen ANSI/ASCII sıra tabanlı terminal RPG oyunu" src="./assets/project-terminal-rpg.svg" width="410"></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-    <img alt="Teknoloji Yığını ve Çalışma Ortamı: Diller, Araç Zinciri, Veri Tabanı ve Backend, Çalışma Ortamı" src="./assets/stack-dark.svg" width="100%">
-  </picture>
+  <img alt="Teknoloji Yığını ve Çalışma Ortamı: Diller, Araç Zinciri, Veri Tabanı ve Backend, Çalışma Ortamı" src="./assets/stack.svg" width="100%">
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-lab-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/section-lab-light.svg">
-    <img alt="Öğrenme, Ders ve Deneme Repoları — ders ve deneme repoları" src="./assets/section-lab-dark.svg" width="100%">
-  </picture>
+  <img alt="Öğrenme, Ders ve Deneme Repoları — ders ve deneme repoları" src="./assets/section-lab.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ilhansamiadakli-cpu?tab=repositories"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/lab-light.svg">
-    <img alt="Öğrenme, Ders ve Deneme Repoları: VoideEngine-Remake, C-Cpp-Laboratory, Java--.java--laboratory, SQL---mySQL---laboratory, remotion-lab — Tüm repoları incele" src="./assets/lab-dark.svg" width="100%">
-  </picture></a>
+  <a href="https://github.com/ilhansamiadakli-cpu?tab=repositories"><img alt="Öğrenme, Ders ve Deneme Repoları: VoideEngine-Remake, C-Cpp-Laboratory, Java--.java--laboratory, SQL---mySQL---laboratory, remotion-lab — Tüm repoları incele" src="./assets/lab.svg" width="100%"></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-    <img alt="GitHub Telemetri: Son 12 ay katkı yoğunluğu, seri, repo, yıldız ve dil dağılımı" src="./assets/stats-dark.svg" width="100%">
-  </picture>
+  <img alt="Son 12 ay katkı geçmişi: 3D katkı şehri, commit, PR, yıldız, fork, açık repo, en uzun seri ve dil dağılımı (günlük güncellenir)" src="./assets/city-3d.svg" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Katkı akvaryumu: balık yalnızca boş günleri yer, commit yapılan günler kalır (günlük güncellenir)" src="./assets/fish.svg" width="100%">
 </p>
